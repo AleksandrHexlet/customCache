@@ -1,4 +1,4 @@
-package ru.sber;
+package ru;
 
 import java.util.*;
 
